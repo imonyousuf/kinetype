@@ -1,0 +1,46 @@
+/* Kinetype: electric violet and lime, with the type itself as the hero. */
+:root {
+  --violet: #6a4bff;
+  --violet-d: #4a2fe0;
+  --lime: #d8ff3e;
+  --ink: #0f0f12;
+  --panel: #17171c;
+  --panel2: #1e1e25;
+  --line: #2a2a33;
+  --text: #f4f4f6;
+  --muted: #a3a3b0;
+  --faint: #6f6f7c;
+  --sans: "Figtree", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --display: "Bricolage Grotesque", var(--sans);
+  color-scheme: dark;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--ink); color: var(--text); font: 400 16px/1.55 var(--sans); }
+img, canvas { display: block; max-width: 100%; }
+button, input, select, textarea { font: inherit; color: inherit; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--lime); outline-offset: 2px; border-radius: 6px; }
+[hidden] { display: none !important; }
+
+.logo { display: inline-flex; align-items: center; gap: 10px; font: 800 20px var(--display); letter-spacing: -0.03em; text-decoration: none; }
+.kmark { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 9px; background: var(--lime); color: #1d1270; font: 800 18px var(--display); }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 44px; padding: 0 20px; border-radius: 999px; border: 0; cursor: pointer;
+  font-weight: 700; font-size: 15px; text-decoration: none; white-space: nowrap; transition: transform 0.18s cubic-bezier(0.2, 0.8, 0.2, 1), background 0.2s, box-shadow 0.2s; }
+.btn:hover { transform: translateY(-1px); }
+.btn:active { transform: translateY(0) scale(0.98); }
+.btn.lime { background: var(--lime); color: #1d1270; }
+.btn.lime:hover { box-shadow: 0 10px 30px -10px rgba(216, 255, 62, 0.6); }
+.btn.ghost-w { background: transparent; color: #fff; box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, 0.45); }
+.btn.ghost-w:hover { background: rgba(255, 255, 255, 0.08); }
+.btn.ghost { background: transparent; box-shadow: inset 0 0 0 1.5px var(--line); }
+.btn.ghost:hover { background: var(--panel2); }
+.btn.sm { height: 36px; padding: 0 14px; font-size: 14px; }
+.btn:disabled { opacity: 0.45; cursor: default; transform: none; box-shadow: none; }
+
+.toast { position: fixed; left: 50%; bottom: 24px; z-index: 60; transform: translate(-50%, 20px); opacity: 0; pointer-events: none; display: flex; gap: 12px; align-items: center;
+  background: var(--lime); color: #1d1270; padding: 10px 16px; border-radius: 999px; font-size: 14px; font-weight: 700; box-shadow: 0 16px 40px -16px rgba(0, 0, 0, 0.6);
+  transition: opacity 0.25s, transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.toast.on { opacity: 1; transform: translate(-50%, 0); pointer-events: auto; }
+.toast button { background: none; border: 0; color: inherit; font-weight: 800; text-decoration: underline; cursor: pointer; padding: 0; }

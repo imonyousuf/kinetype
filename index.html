@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kinetype: animated type for posts and title cards</title>
+    <meta name="description" content="Turn a line of text into an animated post or title card. Six motions, your colours, every size, and a video export, all in your browser." />
+    <meta name="theme-color" content="#6a4bff" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Kinetype: type that moves" />
+    <meta property="og:description" content="Type a line, pick a motion and a size, and export a video for Reels, TikTok or YouTube." />
+    <meta property="og:image" content="https://kinetype-by-imon.vercel.app/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@100..900&family=Big+Shoulders+Display:wght@100..900&family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Fraunces:opsz,wght@9..144,100..900&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body class="landing">
+    <div class="hero-band">
+      <header class="nav">
+        <a class="logo" href="/"><span class="kmark" aria-hidden="true">K</span>Kinetype</a>
+        <nav aria-label="Sections"><a href="#motions">Motions</a><a href="#sizes">Sizes</a><a href="#export">Export</a></nav>
+        <a class="btn lime sm" href="/app/">Open the editor</a>
+      </header>
+
+      <section class="hero">
+        <div class="hero-copy">
+          <h1>Type that moves.</h1>
+          <p class="lede">Turn a line of text into an animated post or title card. Six motions, your colours, every size, and a video you can post, made right in your browser.</p>
+          <div class="cta"><a class="btn lime" href="/app/">Open the editor</a><a class="btn ghost-w" href="#motions">See the motions</a></div>
+          <label class="try">
+            <span>Try your own line</span>
+            <input id="tryIn" type="text" maxlength="24" placeholder="Make it move" autocomplete="off" spellcheck="false" />
+          </label>
+        </div>
+        <div class="phones" aria-label="Three animated examples">
+          <div class="phone p1"><canvas data-demo="0"></canvas></div>
+          <div class="phone p2"><canvas data-demo="1"></canvas></div>
+          <div class="phone p3"><canvas data-demo="2"></canvas></div>
+        </div>
+      </section>
+    </div>
+
+    <main>
+      <section class="motions" id="motions">
+        <div class="sec-head">
+          <h2>Six motions, timed to the frame.</h2>
+          <p>Each one is a template to start from. Change the words, the colours or the size and it still lands on the beat.</p>
+        </div>
+        <div class="tiles" id="tiles"></div>
+      </section>
+
+      <section class="sizes" id="sizes">
+        <div class="sec-head">
+          <h2>One project, every feed.</h2>
+          <p>Switch between 9:16, 1:1 and 16:9 and the type refits itself, so one idea covers Reels, posts and YouTube.</p>
+        </div>
+        <div class="frames">
+          <figure><div class="fr story"><canvas data-size="story"></canvas></div><figcaption><b>9:16</b>Reels, TikTok, Stories</figcaption></figure>
+          <figure><div class="fr square"><canvas data-size="square"></canvas></div><figcaption><b>1:1</b>Feed posts</figcaption></figure>
+          <figure><div class="fr wide"><canvas data-size="wide"></canvas></div><figcaption><b>16:9</b>YouTube, slides</figcaption></figure>
+        </div>
+      </section>
+
+      <section class="feats" id="export">
+        <article><h3>Your colours and fonts</h3><p>Start from a palette or set your own background, text and accent. Wrap a word in *asterisks* to give it the accent colour.</p></article>
+        <article><h3>Video export in your browser</h3><p>Kinetype records one perfect loop at full HD and hands you the file. Nothing is uploaded, and there's nothing to install.</p></article>
+        <article><h3>Projects that wait for you</h3><p>Save as many projects as you like. They stay in this browser, ready for the next post.</p></article>
+      </section>
+
+      <section class="band">
+        <h2>Your next post starts with one line.</h2>
+        <a class="btn lime" href="/app/">Open the editor</a>
+      </section>
+    </main>
+
+    <footer class="foot">Kinetype is a mini project by <a href="https://github.com/imonyousuf" target="_blank" rel="noopener">Imon Yousuf</a>.</footer>
+    <script type="module" src="/src/landing.ts"></script>
+  </body>
+</html>
